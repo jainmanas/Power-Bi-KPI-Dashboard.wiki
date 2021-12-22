@@ -21,7 +21,9 @@ The dashboard consists of three different report pages, viz. Exec Summary, Produ
 2. Click on the "Power Bi Dashboard.pbix" file and 
 3. Download the file on your system to interact with the dashboard yourself. 
 
+![Download1](https://user-images.githubusercontent.com/95643714/147076904-d3430950-c9db-4b90-9094-53fa50d15815.png)
 
+![Download2](https://user-images.githubusercontent.com/95643714/147076925-fb6b2ccc-43e1-43da-8095-1a9ce443ce94.png)
 
 
 
