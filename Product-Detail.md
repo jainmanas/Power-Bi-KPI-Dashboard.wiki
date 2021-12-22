@@ -1,1 +1,0 @@
-![](![Power Bi Product Detail](https://user-images.githubusercontent.com/95643714/147057692-e91b1fd8-3e68-4a80-96d7-5ea93cdded0e.PNG))
