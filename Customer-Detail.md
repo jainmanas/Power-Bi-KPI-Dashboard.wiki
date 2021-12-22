@@ -1,0 +1,1 @@
+![](![Power Bi Customer Detail](https://user-images.githubusercontent.com/95643714/147058180-183951b7-b19f-4f50-a07b-feee8ae62ab8.PNG))
